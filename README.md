@@ -96,7 +96,7 @@ Diverging palette, midpoint zero, symmetric limits.
 
 ![Change in remittances received, 2013 to 2023](figures/q3_change_map.svg)
 
-### 3.3 Why the midpoint is zero (max 80 words)
+### 3.3 Why the midpoint is zero 
 
 Zero must be the midpoint so increases and decreases have distinct hues and near-zero changes remain visually neutral rather than misread as gains or losses. If the two sides of the scale have unequal lengths, zero shifts off-center and color intensity stops matching magnitude: a compressed side exaggerates small changes while a stretched side mutes large ones, distorting cross-country comparisons.
 
@@ -108,5 +108,5 @@ Circles are sized by 2023 population (`wdi_multi.csv`), colored by remittances (
 
 ![Dorling cartogram](figures/bonus_dorling.svg)
 
-**What it shows (max 80 words):**\
+**What it shows:**\
 Sizing circles by 2023 population highlights large economies whose remittance shares look visually modest on a standard map, while shrinking small or sparsely populated countries that sit near the top of percentage-of-GDP rankings. It exposes the gap between macroeconomic dependence and demographic scale.
